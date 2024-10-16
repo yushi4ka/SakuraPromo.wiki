@@ -2,7 +2,7 @@ Welcome to the SakuraPromo wiki!
 
 <div align="center">
   
-# SakuraPromo
+# SakuraPromoWiki
 
 <string> ===--------------------------------------------------------=== </string>
 
