@@ -6,7 +6,7 @@ Welcome to the SakuraPromo wiki!
 
 <string> ===--------------------------------------------------------=== </string>
 
-Syntax
+## Syntax
 
 |      Syntax            |  Description                     |
 |------------------------|----------------------------------|
