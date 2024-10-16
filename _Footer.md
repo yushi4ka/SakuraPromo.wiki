@@ -1,1 +1,6 @@
-1
+[![](https://discord.com/api/guilds/1194350591166652498/widget.png)](https://discord.gg/f3M5aZufpc "Discord")
+[![](https://img.shields.io/modrinth/dt/SakuraPromo?color=00AF5C&label=Downloads&logo=modrinth)](https://modrinth.com/plugin/sakurapromo "Modrinth Downloads")
+[![](https://img.shields.io/modrinth/followers/SakuraPromo?style=flat&color=00AF5C&label=Followers&logo=modrinth)](https://modrinth.com/plugin/sakurapromo "Modrinth Followers")
+[![](https://img.shields.io/github/v/release/yushi4ka/SakuraPromo?display_name=release&label=Relese&color=magenta&logo=github)](https://github.com/yushi4ka/SakuraPromo/releases/latest "Latest release")
+[![](https://img.shields.io/github/watchers/yushi4ka/SakuraPromo?style=flat&label=Watchears&color=magenta&logo=github)](https://github.com/yushi4ka/SakuraPromo "GitHub Watchers")
+[![](https://img.shields.io/github/stars/yushi4ka/SakuraPromo?style=flat&label=Stars&color=magenta&logo=github)](https://github.com/yushi4ka/SakuraPromo/stargazers "GitHub Stars")
