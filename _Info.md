@@ -1,0 +1,1 @@
+[Syntax](https://github.com/yushi4ka/SakuraPromo)
